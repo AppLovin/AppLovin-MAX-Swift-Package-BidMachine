@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/bidmachine/BidMachine-SPM.git", exact: "3.8.0")
+        .package(url: "https://github.com/bidmachine/BidMachine-SPM.git", exact: "3.8.1")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationBidMachineAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bidmachine-adapter/AppLovinMediationBidMachineAdapter-3.8.0.0.1.zip",
-            checksum: "2dbc52cb24d800084cc67e5a898b8d4684efe5f6f4dc60f895d1acc0b4d69812"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bidmachine-adapter/AppLovinMediationBidMachineAdapter-3.8.1.0.0.zip",
+            checksum: "c673acb58da5ec2157439b03937f47b7102b456d4b94828031c184ce41a104bc"
         )
     ]
 )
